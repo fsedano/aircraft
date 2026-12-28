@@ -184,7 +184,7 @@
     "rollup-plugin-scss": "^3.0.0",
     "safe-stable-stringify": "^2.3.1",
     "sass": "^1.45.1",
-    "semver": "^7.3.8",
+    "semver": "^7.8.6",
     "simple-keyboard-layouts": "^3.1.32",
     "use-events": "^1.4.2",
     "uuid": "^9.0.0",
